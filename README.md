@@ -11,7 +11,7 @@ Backend engineer (6+ years) based in **Valjevo, Serbia**. I build APIs and CRM i
 | [inco81app](https://github.com/SlobodanSkaric/inco81app) | NestJS REST API — employees, work hours, PTO, product orders, RBAC |
 | [front81](https://github.com/SlobodanSkaric/front81) | React + TypeScript + Vite frontend for the Inco Print portal |
 | [request_line](https://github.com/SlobodanSkaric/request_line) | FastAPI + Postgres — internal request intake & approval workflows |
-| [request_line](https://github.com/SlobodanSkaric/gym-back) | Laravel + Postgres — App for gym  |
+| [Gym](https://github.com/SlobodanSkaric/gym-back) | Laravel + Postgres — App for gym  |
 ### Links
 
 - LinkedIn: [slobodan-skaric](https://www.linkedin.com/in/slobodan-skaric-08978312b)
