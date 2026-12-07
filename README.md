@@ -12,7 +12,6 @@ Backend engineer (6+ years) based in **Valjevo, Serbia**. I build APIs and CRM i
 | [front81](https://github.com/SlobodanSkaric/front81) | React + TypeScript + Vite frontend for the Inco Print portal |
 | [request_line](https://github.com/SlobodanSkaric/request_line) | FastAPI + Postgres — internal request intake & approval workflows |
 | [request_line](https://github.com/SlobodanSkaric/gym-back) | Laravel + Postgres — App for gym  |
-https://github.com/SlobodanSkaric/gym-back
 ### Links
 
 - LinkedIn: [slobodan-skaric](https://www.linkedin.com/in/slobodan-skaric-08978312b)
